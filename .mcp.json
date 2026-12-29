@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sfx-garimpo": {
+      "command": "node",
+      "args": ["src/mcp.js"]
+    }
+  }
+}

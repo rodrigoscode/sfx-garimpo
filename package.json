@@ -1,0 +1,19 @@
+{
+  "name": "sfx-garimpo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Busca, tags e download das prévias gratuitas (lqMp3) do Epidemic Sound, extraído do IkSound",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "sfx-garimpo": "./src/cli.js",
+    "sfx-garimpo-mcp": "./src/mcp.js"
+  },
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "mcp": "node src/mcp.js"
+  }
+}
